@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arthur Presotto — Aulas Particulares de Inglês</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (utilities only, preflight disabled) -->
+  <script>
+    window.tailwind = window.tailwind || {};
+    tailwind.config = { corePlugins: { preflight: false } };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Font Awesome 6 Free — brand & solid icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <i data-lucide="book-open" style="width:20px;height:20px;"></i>
+        Arthur Presotto
+      </a>
+      <div class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#aulas">Aulas</a>
+        <a href="#contato">Contato</a>
+        <button class="nav-toggle" aria-label="Alternar tema">
+          <i data-lucide="moon" style="width:14px;height:14px;"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="home">
+    <h1 class="hero-title">
+      Hey there —<br>I'm Teacher Arthur.
+    </h1>
+    <p class="hero-subtitle">
+      Professor de inglês com certificação Cambridge CELTA e nível C1 Avançado.
+      Aulas comunicativas e personalizadas — online ou presenciais — desde 2019.
+    </p>
+    <div class="hero-tags">
+      <span class="tag">General English</span>
+      <span class="tag">Business English</span>
+      <span class="tag">Inglês para Viagens</span>
+      <span class="tag">Conversação</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#contato" class="btn-primary">Aula Experimental Gratuita</a>
+      <a href="#sobre" class="btn-outline">Saiba Mais</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVIÇOS — CAROUSEL
+  ============================================================ -->
+  <section class="carousel-section" id="servicos">
+    <div class="carousel-track" id="services-track">
+      <!-- Card 1: General English -->
+      <div class="carousel-card" style="background:#12122c;">
+        <div class="carousel-card-inner">
+          <div class="carousel-card-icon">
+            <i data-lucide="book-open" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+            <span class="carousel-card-tag">Habilidades Gerais</span>
+            <h3 class="carousel-card-title">General English</h3>
+            <p class="carousel-card-desc">Do básico ao avançado com metodologia comunicativa e progressiva.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Business English -->
+      <div class="carousel-card" style="background:#14302a;">
+        <div class="carousel-card-inner">
+          <div class="carousel-card-icon">
+            <i data-lucide="briefcase" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+            <span class="carousel-card-tag">Mundo Corporativo</span>
+            <h3 class="carousel-card-title">Business English</h3>
+            <p class="carousel-card-desc">Reuniões, negociações e e-mails profissionais com confiança.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Inglês para Viagens -->
+      <div class="carousel-card" style="background:#181838;">
+        <div class="carousel-card-inner">
+          <div class="carousel-card-icon">
+            <i data-lucide="globe" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+            <span class="carousel-card-tag">Mobilidade Global</span>
+            <h3 class="carousel-card-title">Inglês para Viagens</h3>
+            <p class="carousel-card-desc">Comunique-se com confiança em qualquer lugar do mundo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Conversação -->
+      <div class="carousel-card" style="background:#2a1810;">
+        <div class="carousel-card-inner">
+          <div class="carousel-card-icon">
+            <i data-lucide="message-circle" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+            <span class="carousel-card-tag">Fluência Oral</span>
+            <h3 class="carousel-card-title">Conversação em Inglês</h3>
+            <p class="carousel-card-desc">Naturalidade e confiança por meio de diálogos reais.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Arrow controls -->
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="services-prev" aria-label="Anterior">&#8249;</button>
+      <button class="carousel-btn" id="services-next" aria-label="Próximo">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SOBRE MIM
+  ============================================================ -->
+  <section class="stories-section" id="sobre">
+    <div class="section-header reveal">
+      <h2 class="section-title">Sobre Mim</h2>
+      <a href="#contato" class="section-link">
+        Fale comigo
+        <i data-lucide="chevron-right" style="width:14px;height:14px;"></i>
+      </a>
+    </div>
+
+    <div class="stories-grid">
+
+      <!-- Card 1: Quem sou eu -->
+      <div class="story-card reveal delay-1">
+        <div class="img-wrapper">
+          <img
+            src="/assets/about-me.png"
+            alt="Teacher Arthur — professor de inglês"
+          />
+        </div>
+        <div class="story-tag" style="color:#7c3aed;">Sobre mim</div>
+        <h3 class="story-title">Teacher Arthur — 26 anos e apaixonado pelo inglês</h3>
+        <div class="story-meta">Cambridge CELTA · C1 Avançado · +19 anos estudando</div>
+      </div>
+
+      <!-- Card 2: Certificações -->
+      <div class="story-card reveal delay-2">
+        <div class="img-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=800&q=80"
+            alt="Certificação Cambridge CELTA"
+          />
+        </div>
+        <div class="story-tag" style="color:#0ea5e9;">Certificações</div>
+        <h3 class="story-title">Cambridge CELTA — qualificado para ensinar em qualquer país</h3>
+        <div class="story-meta">Obtido em 2021 · Cambridge English</div>
+      </div>
+
+      <!-- Card 3: Trajetória -->
+      <div class="story-card reveal delay-3">
+        <div class="img-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+            alt="Aulas de inglês — trajetória"
+          />
+        </div>
+        <div class="story-tag" style="color:#16a34a;">Trajetória</div>
+        <h3 class="story-title">8 anos ensinando inglês — turmas nacionais e internacionais</h3>
+        <div class="story-meta">Desde 2019 · Escola de idiomas e particulares</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIÊNCIA INTERNACIONAL
+  ============================================================ -->
+  <section class="vibes-section" id="experiencia">
+    <div class="section-header reveal">
+      <h2 class="section-title">Experiência Internacional</h2>
+      <a href="#contato" class="section-link">
+        Saiba mais
+        <i data-lucide="chevron-right" style="width:14px;height:14px;"></i>
+      </a>
+    </div>
+
+    <div class="vibes-track">
+
+      <div class="vibes-photo reveal delay-1">
+        <img
+          src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=540&q=80"
+          alt="Southampton, Inglaterra"
+        />
+        <div class="vibes-caption">
+          <div class="vibes-caption-title">Southampton, Inglaterra · 2016</div>
+          <div class="vibes-caption-meta">Um mês de imersão na cultura inglesa</div>
+        </div>
+      </div>
+
+      <div class="vibes-photo reveal delay-2">
+        <img
+          src="/assets/edimburgo.png"
+          alt="Edinburgh, Escócia"
+        />
+        <div class="vibes-caption">
+          <div class="vibes-caption-title">Edinburgh, Escócia · 2024</div>
+          <div class="vibes-caption-meta">Intercâmbio de um mês na Escócia</div>
+        </div>
+      </div>
+
+      <div class="vibes-photo reveal delay-3">
+        <img
+          src="/assets/london.png"
+          alt="Londres, Inglaterra"
+        />
+        <div class="vibes-caption">
+          <div class="vibes-caption-title">Londres, Inglaterra · 2024</div>
+          <div class="vibes-caption-meta">Revisitando e expandindo horizontes na Inglaterra</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       AS AULAS — METODOLOGIA
+  ============================================================ -->
+  <section class="aulas-section" id="aulas">
+    <div class="section-header reveal">
+      <h2 class="section-title">As Aulas</h2>
+    </div>
+
+    <div class="aulas-grid">
+
+      <!-- Metodologia -->
+      <div class="aula-card reveal delay-1">
+        <div class="aula-card-icon">
+          <i data-lucide="zap" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="aula-card-title">Metodologia Comunicativa</div>
+        <p class="aula-card-desc">
+          O método é totalmente voltado para a comunicação desde o primeiro dia.
+          Aulas envolventes e personalizadas de acordo com os objetivos de cada aluno.
+        </p>
+      </div>
+
+      <!-- Turmas -->
+      <div class="aula-card reveal delay-2">
+        <div class="aula-card-icon">
+          <i data-lucide="users" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="aula-card-title">Turmas Flexíveis</div>
+        <p class="aula-card-desc">Aulas individuais ou em grupos de até 3 pessoas.</p>
+        <span class="badge badge-dark">Duplas: 10% de desconto</span>
+        <span class="badge badge-dark">Trios: 15% de desconto</span>
+      </div>
+
+      <!-- Formato -->
+      <div class="aula-card reveal delay-3">
+        <div class="aula-card-icon">
+          <i data-lucide="monitor" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="aula-card-title">Formato & Primeira Aula</div>
+        <p class="aula-card-desc">Aulas online ou presenciais a domicílio — você escolhe o que funciona melhor.</p>
+        <span class="badge badge-accent">✦ Aula experimental GRATUITA</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DEPOIMENTOS
+  ============================================================ -->
+  <section class="testimonials-section" id="depoimentos">
+    <div class="section-header reveal">
+      <h2 class="section-title">O que dizem os alunos</h2>
+    </div>
+
+    <div class="testimonials-track">
+
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card reveal delay-1">
+        <p class="testimonial-quote">
+          "As aulas sempre são dinâmicas e o Arthur sempre busca materiais e maneiras para deixar as aulas mais interessantes.
+          Quando iniciei as aulas eu mal sabia os cumprimentos básicos — hoje consigo me virar bem em uma viagem."
+        </p>
+        <div class="testimonial-highlight">
+          "Eu realmente aprendi mais do que achei que poderia aprender."
+        </div>
+        <div class="testimonial-author">Aluna Particular · Nível A2+ · 2025</div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card reveal delay-2">
+        <p class="testimonial-quote">
+          "O que eu mais gostava era que, mesmo errando ou esquecendo alguma palavra, eu não me sentia julgado,
+          e sim incentivado a tentar mais uma vez. Minha evolução foi rápida: você me ajudou na construção de frases, técnicas e confiança."
+        </p>
+        <div class="testimonial-highlight">
+          "Tu me ensinou uma técnica que ainda uso mesmo depois de 1 ano morando nos EUA."
+        </div>
+        <div class="testimonial-author">Aluno Particular · Nível B2+ · 2025</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA / CONTATO
+  ============================================================ -->
+  <section class="cta-section" id="contato">
+    <h2 class="reveal">
+      Pronto para atingir a fluência e<br>abrir novos horizontes?
+    </h2>
+    <p class="reveal delay-1">
+      Preencha o formulário e entrarei em contato para agendar sua aula experimental gratuita.
+    </p>
+
+    <!--
+      FormSubmit.co — substitua o endereço abaixo pelo seu e-mail pessoal.
+      Na primeira submissão, você receberá um e-mail de confirmação.
+    -->
+    <form
+      class="contact-form reveal delay-2"
+      action="https://formsubmit.co/luiz.scarparo@hotmail.com"
+      method="POST"
+    >
+      <!-- FormSubmit options -->
+      <input type="hidden" name="_subject"  value="Novo agendamento — Teacher Arthur" />
+      <input type="hidden" name="_captcha"  value="false" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="text"   name="_honey"    style="display:none" tabindex="-1" autocomplete="off" />
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome"  type="text"  name="nome"     placeholder="Seu nome completo" required />
+        </div>
+        <div class="form-group">
+          <label for="f-email">E-mail</label>
+          <input id="f-email" type="email" name="email"    placeholder="seu@email.com"     required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="f-tel">WhatsApp / Telefone</label>
+        <input id="f-tel" type="tel" name="telefone" placeholder="(00) 00000-0000" required />
+      </div>
+
+      <div class="form-group">
+        <label for="f-msg">Mensagem <span class="label-optional">(opcional)</span></label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte um pouco sobre seus objetivos..." rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        <i data-lucide="calendar-check" style="width:16px;height:16px;"></i>
+        Agendar agora
+      </button>
+    </form>
+
+    <a
+      href="https://wa.me/5554999196704"
+      target="_blank"
+      rel="noopener"
+      class="btn-whatsapp reveal delay-3"
+      aria-label="Chamar no WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp" style="font-size:18px;"></i>
+      Chamar no WhatsApp
+    </a>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="footer-copy">© 2026 Arthur Presotto</div>
+    <div class="footer-icons">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/arthurpresotto/" target="_blank" rel="noopener" aria-label="Instagram">
+        <i class="fa-brands fa-instagram" style="font-size:16px;"></i>
+      </a>
+      <!-- WhatsApp / phone -->
+      <a href="#contato" aria-label="Contato">
+        <i data-lucide="phone" style="width:16px;height:16px;"></i>
+      </a>
+      <!-- Location -->
+      <a href="#experiencia" aria-label="Localização">
+        <i data-lucide="map-pin" style="width:16px;height:16px;"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
